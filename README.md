@@ -49,6 +49,7 @@ Tools listed here emphasize **agentic capabilities** (multi-step reasoning, docu
 | **[HR Acuity](https://www.hracuity.com/)** 🩺 | **$150M+ (Est.)** | Purpose-built platform for employee relations, investigation automation, and policy guidance. | Custom Pricing | **No free tier.** Demo available. |
 | **[SixFifty](https://www.sixfifty.com/)** ⚖️ | **$70M+ (Acq.)** | AI-powered policy generator for employee handbooks with multi-state legal intelligence. | Starts ~$250 /mo | **No free tier.** |
 | **[Auditocity](https://auditocity.com/)** 🔍 | **$10M+ (Est.)** | AI-powered HR compliance auditing platform with 14,000+ questions. Automated findings & risk reports. | Custom Annual | **Free Trial available** for self-audits. |
+| **[AI Tool for HR](https://aitoolforhr.com/)** | **Free web tool** | Free HR workflow toolkit and AI tool evaluator for recruiting, onboarding, and HR operations. | Free | **100% free online**, no signup required. |
 
 **Other notable mentions**: Paylocity (AI compliance dashboards), Gusto (compliance automation), BambooHR (compliance add-ons), and Microsoft Copilot for HR compliance workflows.
 
